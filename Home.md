@@ -1,0 +1,1 @@
+4/30/25 - Honors conversion project finished. Instructions: Use ChatGPT's code for an autoencoder, insert own data (Used Smarket, data from ISLP for the S&P 500 between 2001 and 2005), find data for reconstruction error, and draw some possible conclusions and explanations from that.
