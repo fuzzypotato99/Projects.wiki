@@ -1,1 +1,3 @@
-4/30/25 - Honors conversion project finished. Instructions: Use ChatGPT's code for an autoencoder, insert own data (Used Smarket, data from ISLP for the S&P 500 between 2001 and 2005), find data for reconstruction error, and draw some possible conclusions and explanations from that.
+CSE2600 final project: Attempting to predict March Madness Cinderella teams. Took College Basketball Dataset from Kaggle, did some preprocessing to cut it from all teams from 2013-2024 to just double-digit tournament teams, conducted PCA and created some terrible models.
+
+Honors conversion project: Use ChatGPT's code for an autoencoder, insert own data (Used Smarket, data from ISLP for the S&P 500 between 2001 and 2005), find data for reconstruction error, and draw some possible conclusions and explanations from that.
